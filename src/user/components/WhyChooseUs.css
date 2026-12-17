@@ -1,0 +1,114 @@
+.why-choose-us {
+  padding: 75px 8%;
+  background: #f8fafc;
+  text-align: center;
+}
+
+.why-choose-heading {
+  max-width: 680px;
+  margin: 0 auto 38px;
+}
+
+.why-choose-heading > span {
+  color: #2563eb;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 2px;
+}
+
+.why-choose-heading h2 {
+  margin: 10px 0 12px;
+  color: #172554;
+  font-size: 34px;
+}
+
+.why-choose-heading p {
+  color: #64748b;
+  line-height: 1.7;
+}
+
+.why-choose-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 24px;
+  max-width: 1180px;
+  margin: 0 auto;
+  perspective: 1100px;
+}
+
+.why-choose-card {
+  position: relative;
+  overflow: hidden;
+  min-height: 210px;
+  padding: 32px 26px;
+  border: 1px solid #e8edf5;
+  border-radius: 18px;
+  background: #ffffff;
+  box-shadow: 0 8px 26px rgba(15, 23, 42, 0.05);
+  transition: box-shadow 0.35s ease, border-color 0.3s ease;
+  will-change: transform;
+}
+
+.why-choose-card::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  opacity: var(--glow-opacity, 0);
+  background: radial-gradient(
+    circle at var(--glow-x, 50%) var(--glow-y, 50%),
+    rgba(37, 99, 235, 0.09) 0%,
+    transparent 62%
+  );
+  transition: opacity 0.25s ease;
+}
+
+.why-choose-card:hover {
+  border-color: rgba(37, 99, 235, 0.28);
+  box-shadow: 0 22px 44px rgba(23, 37, 84, 0.12);
+}
+
+.why-choose-icon {
+  width: 48px;
+  height: 48px;
+  margin: 0 auto 18px;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  background: #eff6ff;
+  color: #2563eb;
+  font-size: 20px;
+  font-weight: 800;
+  transition: transform 0.3s cubic-bezier(0.22, 1, 0.36, 1), background 0.3s ease, color 0.3s ease;
+}
+
+.why-choose-card:hover .why-choose-icon {
+  transform: scale(1.1) rotate(-6deg);
+  background: #2563eb;
+  color: #ffffff;
+}
+
+.why-choose-card h3 {
+  color: #172554;
+  margin-bottom: 10px;
+  font-size: 20px;
+}
+
+.why-choose-card p {
+  color: #64748b;
+  line-height: 1.65;
+}
+
+@media (max-width: 768px) {
+  .why-choose-us {
+    padding: 55px 5%;
+  }
+
+  .why-choose-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .why-choose-heading h2 {
+    font-size: 27px;
+  }
+}
